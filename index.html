@@ -3,18 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KeeXCorp</title>
-
+    <title>Kee X Corp | Portfolio & Inversiones</title>
+    <!-- Vinculación del archivo CSS (Asegúrate de que tu archivo se llame exactamente 'estilos.css') -->
     <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
 
+    <!-- =========================================
+       MENÚ SUPERIOR
+    ========================================= -->
     <header>
         <nav class="menu">
-            <div class="logo">
-                KeeXCorp
-            </div>
-
+            <div class="logo">KeeXCorp</div>
             <ul>
                 <li><a href="#inicio">Inicio</a></li>
                 <li><a href="#nosotros">Nosotros</a></li>
@@ -24,47 +24,136 @@
         </nav>
     </header>
 
-    <section id="inicio" class="hero">
-        <h1>Bienvenido a KeeXCorp</h1>
-        <p>Innovación, inversión y crecimiento.</p>
+    <!-- =========================================
+       SECCIÓN PRINCIPAL (REDISEÑO SPLIT 2 COLUMNAS)
+    ========================================= -->
+    <main id="inicio">
+        <section class="hero">
+            <div class="hero-contenedor">
+                
+                <!-- COLUMNA IZQUIERDA: MENSAJES Y CONTADOR -->
+                <div class="hero-izquierda">
+                    <h1>Bienvenido</h1>
+                    <p>Forma parte de nuestro próximo evento:</p>
+                    <p>La ingeniería del capital</p>
 
-        <button id="boton">Conocer más</button>
-    </section>
+                    <!-- Contador Regresivo -->
+                    <div class="contador-principal" id="relojContador">
+                        <div class="bloque-tiempo">
+                            <span id="dias">00</span>
+                            <small>Días</small>
+                        </div>
+                        <div class="bloque-tiempo">
+                            <span id="horas">00</span>
+                            <small>Horas</small>
+                        </div>
+                        <div class="bloque-tiempo">
+                            <span id="minutos">00</span>
+                            <small>Minutos</small>
+                        </div>
+                        <div class="bloque-tiempo">
+                            <span id="segundos">00</span>
+                            <small>Segundos</small>
+                        </div>
+                    </div>
 
-    <section id="nosotros">
-        <h2>Quiénes Somos</h2>
-        <p>
-            Somos un grupo enfocado en inversiones, innovación y desarrollo de proyectos.
-        </p>
-    </section>
+                    <button class="boton-conocer">Conocer más</button>
+                </div>
 
-    <section id="servicios">
-        <h2>Servicios</h2>
+                <!-- COLUMNA DERECHA: CARRUSEL DE IMÁGENES AUTOMÁTICO -->
+                <div class="hero-derecha">
+                    <div class="slider-contenedor">
+                        <div class="slider-track" id="sliderTrack">
+                            <div class="slide"><img src="imagenes/publicidad1.jpg" alt=""></div>
+                            <div class="slide"><img src="imagenes/publicidad2.jpg" alt=""></div>
+                            <div class="slide"><img src="imagenes/publicidad3.jpg" alt=""></div>
+                        </div>
+                    </div>
+                </div>
 
-        <div class="tarjetas">
-            <div class="tarjeta">
-                <h3>Inversiones</h3>
-                <p>Gestión y análisis financiero.</p>
             </div>
+        </section>
 
-            <div class="tarjeta">
-                <h3>Tecnología</h3>
-                <p>Soluciones digitales y automatización.</p>
-            </div>
+        <!-- =========================================
+           SECCIÓN QUIÉNES SOMOS
+        ========================================= -->
+        <section id="nosotros">
+            <h2>Quiénes Somos</h2>
+            <p>
+                Somos una firma de inversión y desarrollo empresarial en etapa de consolidación, fundada con la visión de construir un portafolio diversificado en sectores estratégicos. Nuestro enfoque está diseñado bajo principios de estricta disciplina financiera, optimización de costos y visión patrimonial. Nos dedicamos a identificar, adquirir y potenciar oportunidades de negocio con alto potencial de generación de flujo, creando valor sólido y sostenible desde la base.
+            </p>
+        </section>
 
-            <div class="tarjeta">
-                <h3>Proyectos</h3>
-                <p>Desarrollo y crecimiento empresarial.</p>
+        <!-- =========================================
+           SECCIÓN SERVICIOS
+        ========================================= -->
+        <section id="servicios">
+            <h2>Servicios</h2>
+            <div class="tarjetas">
+                
+                <!-- Tarjeta 1 -->
+                <article class="tarjeta">
+                    <h3>Gestión Patrimonial</h3>
+                    <p>Inversiones y gestión corporativa.</p>
+                </article>
+
+                <!-- Tarjeta 2 -->
+                <article class="tarjeta">
+                    <h3>Banca de Inversión</h3>
+                    <p>Co-inversión y alianzas estratégicas.</p>
+                </article>
+
+                <!-- Tarjeta 3 -->
+                <article class="tarjeta">
+                    <h3>Desarrollo Corporativo</h3>
+                    <p>Incubación y desarrollo de negocios.</p>
+                </article>
+
             </div>
+        </section>
+
+        <!-- =========================================
+           SECCIÓN CONTACTO
+        ========================================= -->
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>Email: info@keexcorp.com</p>
+        </section>
+    </main>
+
+    <!-- =========================================
+       VENTANA EMERGENTE (MODAL REPARADO CON TRANSPARENCIA)
+    ========================================= -->
+    <div id="ventanaAviso" class="modal">
+        <div class="modal-contenido">
+            <!-- Botón para cerrar con la X -->
+            <button id="cerrarAviso" class="cerrar">&times;</button>
+            
+            <!-- Icono de Alerta -->
+            <div class="icono-alerta">!</div>
+            
+            <!-- Contenido textual solicitado -->
+            <h1>Disculpe las molestias</h1>
+            <div class="linea"></div>
+            <h2>Página en desarrollo</h2>
+            
+            <p class="descripcion">
+                En este momento estamos trabajando para ofrecerle la mejor experiencia posible.
+                <br><br>
+                Muy pronto tendrá acceso a todo nuestro contenido y funcionalidades.
+            </p>
+            
+            <!-- Firma comercial en la ventana -->
+            <div class="marca">
+                <strong>KeeXCorp</strong>
+            </div>
+            
+            <!-- Botón para cerrar e ingresar -->
+            <button id="continuar" class="boton-continuar">Continuar al sitio</button>
         </div>
-    </section>
+    </div>
 
-    <section id="contacto">
-        <h2>Contacto</h2>
-        <p>Email: contacto@keexcorp.com</p>
-    </section>
-
+    <!-- Vinculación del archivo JavaScript (Asegúrate de que tu archivo se llame exactamente 'script.js') -->
     <script src="script.js"></script>
-
 </body>
 </html>
